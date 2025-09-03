@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="LuxElectro — High-end electronics: smartphones, laptops, headphones. Premium tech at your fingertips." />
+  <meta name="keywords" content="electronics, smartphones, laptops, headphones, premium, high-end, shop" />
+  <meta name="author" content="LuxElectro" />
+  <title>LuxElectro — Premium Electronics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#0F172A", // darker slate-900
+            secondary: "#059669", // emerald-600
+            graylight: "#111827", // darker background panels
+            graydark: "#0B1020"   // deeper text/base
+          },
+          fontFamily: {
+            sans: ["Inter", "ui-sans-serif", "system-ui"],
+            display: ["Playfair Display", "serif"]
+          },
+          maxWidth: {
+            'content': '1280px'
+          },
+          boxShadow: {
+            soft: '0 10px 30px rgba(0,0,0,0.25)'
+          },
+          keyframes: {
+            fadeIn: { '0%': { opacity: 0 }, '100%': { opacity: 1 } },
+            slideUp: { '0%': { transform: 'translateY(12px)', opacity: 0 }, '100%': { transform: 'translateY(0)', opacity: 1 } }
+          },
+          animation: {
+            fadeIn: 'fadeIn 0.6s ease both',
+            slideUp: 'slideUp 0.3s ease both'
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body class="font-sans text-gray-100 bg-graydark">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:bg-white focus:text-primary focus:px-3 focus:py-2 focus:rounded">Skip to content</a>
+
+  <div id="app" class="min-h-screen flex flex-col">
+    <!-- Header injected by JS -->
+    <header id="site-header"></header>
+
+    <!-- Main content -->
+    <main id="main" class="flex-1"></main>
+
+    <!-- Footer injected by JS -->
+    <footer id="site-footer" class="mt-16"></footer>
+  </div>
+
+  <!-- Modals root -->
+  <div id="modal-root"></div>
+
+  <!-- Scripts -->
+  <script src="scripts/utils.js" type="module"></script>
+  <script src="scripts/products.js" type="module"></script>
+  <script src="scripts/components.js" type="module"></script>
+  <script src="scripts/cart.js" type="module"></script>
+  <script src="scripts/shop.js" type="module"></script>
+  <script src="scripts/product.js" type="module"></script>
+  <script src="scripts/checkout.js" type="module"></script>
+  <script src="scripts/profile.js" type="module"></script>
+  <script src="scripts/main.js" type="module"></script>
+</body>
+</html> 

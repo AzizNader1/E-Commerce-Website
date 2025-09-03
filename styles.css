@@ -1,0 +1,28 @@
+/* Base styles to complement Tailwind */
+:root {
+  --primary: #1E3A8A;
+  --secondary: #10B981;
+  --graylight: #F3F4F6;
+  --graydark: #111827;
+}
+
+html { scroll-behavior: smooth; }
+
+/***** Animations helpers *****/
+.fade-in { animation: fadeIn 0.6s ease both; }
+.slide-up { animation: slideUp 0.3s ease both; }
+
+/***** Component tweaks *****/
+input[type="range"] { accent-color: var(--primary); }
+
+/***** Image zoom (product detail) *****/
+.image-zoom-container { position: relative; overflow: hidden; }
+.image-zoom-container img { transition: transform .3s ease; }
+.image-zoom-container:hover img { transform: scale(1.05); }
+
+/***** Carousel scrollbar hidden *****/
+.hide-scrollbar { scrollbar-width: none; }
+.hide-scrollbar::-webkit-scrollbar { display: none; }
+
+/***** Focus ring for accessibility *****/
+.focus-ring { outline: 2px solid var(--secondary); outline-offset: 2px; } 
